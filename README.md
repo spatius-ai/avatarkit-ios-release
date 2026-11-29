@@ -1,54 +1,18 @@
-# AvatarKit iOS SDK
+# AvatarKit for Xcode 15
 
-AvatarKit — real-time, audio-driven avatar rendering SDK for iOS.
-
-## Installation
-
-### Swift Package Manager
-
-```swift
-dependencies: [
-    .package(url: "https://github.com/spatius-ai/avatarkit-ios-release.git", from: "1.3.0")
-]
-```
-
-### CocoaPods
-
-CocoaPods trunk no longer accepts new versions, so AvatarKit is published to its own
-[spec repo](https://github.com/spatius-ai/avatarkit-specs). Add it as a source at the top
-of your `Podfile`, and keep the CocoaPods CDN for third-party dependencies:
+Version: `1.3.11-compat-xcode15` (based on mainline 1.3.11).
+Requires Xcode 15.0.1 / Swift 5.9 in Swift 5 language mode, iOS 16.0+.
+Includes arm64 device and arm64 simulator slices.
 
 ```ruby
 source 'https://github.com/spatius-ai/avatarkit-specs.git'
 source 'https://cdn.cocoapods.org/'
-
-pod 'SpatiusAvatarKit', '~> 1.3.0'
+pod 'SpatiusAvatarKit', '1.3.11-compat-xcode15'
 ```
-
-The import name stays `AvatarKit` regardless of which one you use:
 
 ```swift
-import AvatarKit
+.package(url: "https://github.com/spatius-ai/avatarkit-ios-release.git", exact: "1.3.11-compat-xcode15")
 ```
 
-### XCFramework (Binary)
-
-Download the latest `AvatarKit.xcframework` from [Releases](https://github.com/spatius-ai/avatarkit-ios-release/releases), drag it into your Xcode project, and set it to **Embed & Sign**.
-
-## Requirements
-
-- iOS 16.0+
-- Xcode 16.2 / Swift 6.0.3 or later; Swift 5 and Swift 6 language modes
-- Metal, AVFoundation
-- arm64
-
-## Documentation
-
-Full quickstart, API reference, and integration guides:
-
-**https://docs.spatius.ai/quickstarts/ios-sdk**
-
-## Support
-
-- Email: hello@spatialwalk.net
-- Docs: https://docs.spatius.ai
+Import the module as `AvatarKit`. This is a dedicated compiler-compatibility
+release, separate from the iOS 13 deployment-target branch.

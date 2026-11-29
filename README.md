@@ -38,6 +38,7 @@ Download the latest `AvatarKit.xcframework` from [Releases](https://github.com/s
 ## Requirements
 
 - iOS 16.0+
+- Xcode 16.2 / Swift 6.0.3 or later; Swift 5 and Swift 6 language modes
 - Metal, AVFoundation
 - arm64
 

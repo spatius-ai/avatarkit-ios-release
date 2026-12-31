@@ -10,8 +10,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "AvatarKit",
-            url: "https://github.com/spatius-ai/avatarkit-ios-release/releases/download/v1.3.12-beta.1/AvatarKit-1.3.12-beta.1.zip",
-            checksum: "f1b5f62a691c24e98c712655cea6696984bdadc7af3cffcd7ccc0b9ad1c01080"
+            url: "https://github.com/spatius-ai/avatarkit-ios-release/releases/download/v2.0.0/AvatarKit-2.0.0.zip",
+            checksum: "d943d26058b9ee1304d5295fa3406d2a3eac1ace3d603ac34f7e645ddbfddac3"
         )
     ]
 )

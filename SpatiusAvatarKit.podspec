@@ -2,7 +2,7 @@ Pod::Spec.new do |spec|
   spec.name         = "SpatiusAvatarKit"
   # Import name stays `AvatarKit` (`import AvatarKit`).
   spec.module_name  = "AvatarKit"
-  spec.version      = "1.3.12-beta.1"
+  spec.version      = "2.0.0"
   spec.summary      = "AvatarKit — real-time, audio-driven avatar rendering SDK for iOS."
   spec.description  = <<-DESC
                       SpatiusAvatarKit is a high-performance avatar rendering SDK that provides
@@ -18,7 +18,7 @@ Pod::Spec.new do |spec|
   spec.platform     = :ios, "16.0"
 
   spec.source = {
-    :http => "https://github.com/spatius-ai/avatarkit-ios-release/releases/download/v1.3.12-beta.1/AvatarKit-1.3.12-beta.1.zip"
+    :http => "https://github.com/spatius-ai/avatarkit-ios-release/releases/download/v2.0.0/AvatarKit-2.0.0.zip"
   }
   spec.vendored_frameworks = "AvatarKit.xcframework"
 
